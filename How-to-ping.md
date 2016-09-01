@@ -18,3 +18,5 @@ Then call curl using this as the post payload:
 ```sh
 curl -X POST -v -s -H "Content-Type: text/xml" -d @crierping http://crier.prx.tech/ping
 ```
+
+The url can be the feed url, or the url of the site, so `http://99percentinvisible.org` would work as well.
