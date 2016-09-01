@@ -15,6 +15,6 @@ Create a file like this, same it as `crierping`:
 ```
 
 Then call curl using this as the post payload:
-```
+```sh
 curl -X POST -v -s -H "Content-Type: text/xml" -d @crierping http://crier.prx.tech/ping
 ```
