@@ -1,5 +1,5 @@
 Create a file like this, same it as `crierping`:
-```
+```xml
 <?xml version="1.0"?>
 <methodCall>
   <methodName>weblogUpdates.ping</methodName>
