@@ -1,4 +1,4 @@
-Create a file like this, same it as `crierping`:
+Create a file like this, name it `crierping`:
 ```xml
 <?xml version="1.0"?>
 <methodCall>
